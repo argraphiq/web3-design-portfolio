@@ -1,2 +1,20 @@
-# web3-design-portfolio
-My Web3 design portfolio featuring branding, thread designs, social graphics, and bounty submissions.
+# Web3 Design Portfolio
+
+Hi, I'm Abdool Razaq (AR Graphiq).
+
+I'm a graphic designer specializing in:
+- 🎨 Brand Identity
+- 🧵 Web3 Thread Design
+- 📱 Social Media Graphics
+- 📢 Marketing Flyers
+
+## Featured Work
+- Superteam bounty designs
+- Web3 thread graphics
+- Branding projects
+- Social media campaigns
+
+## Contact
+- X: https://x.com/argraphiq
+
+Thanks for visiting my portfolio!
