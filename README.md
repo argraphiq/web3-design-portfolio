@@ -15,6 +15,6 @@ I'm a graphic designer specializing in:
 - Social media campaigns
 
 ## Contact
-- X: https://x.com/argraphiq
+- X: https://x.com/ar_graphiq
 
 Thanks for visiting my portfolio!
